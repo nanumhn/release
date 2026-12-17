@@ -1,7 +1,7 @@
 {
-  "version": "2.5.7",
-  "name": "MuseApprover-Setup-2.5.7.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.7/MuseApprover-Setup-2.5.7.exe",
-  "size": 41208584,
-  "notes": "예약 보내기 안정화"
+  "version": "2.5.8",
+  "name": "MuseApprover-Setup-2.5.8.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.8/MuseApprover-Setup-2.5.8.exe",
+  "size": 41206680,
+  "notes": "예약 보내기 때 크롬 창이 앞으로 나오지 않게"
 }

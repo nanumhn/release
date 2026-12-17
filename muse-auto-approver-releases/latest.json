@@ -1,7 +1,7 @@
 {
-  "version": "2.5.0",
-  "name": "MuseApprover-Setup-2.5.0.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.0/MuseApprover-Setup-2.5.0.exe",
-  "size": 41179796,
-  "notes": "프로그램 안에서 업데이트 확인·받기·설치"
+  "version": "2.5.1",
+  "name": "MuseApprover-Setup-2.5.1.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.1/MuseApprover-Setup-2.5.1.exe",
+  "size": 41192241,
+  "notes": "누른 뒤 쓰던 창으로 포커스 되돌리기, 예약 만들기 한글 입력 수정"
 }

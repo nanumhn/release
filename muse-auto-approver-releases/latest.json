@@ -1,7 +1,7 @@
 {
-  "version": "2.5.3",
-  "name": "MuseApprover-Setup-2.5.3.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.3/MuseApprover-Setup-2.5.3.exe",
-  "size": 41204158,
-  "notes": "예약 보내기를 백그라운드로 (실제 동작 수정)"
+  "version": "2.5.4",
+  "name": "MuseApprover-Setup-2.5.4.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.4/MuseApprover-Setup-2.5.4.exe",
+  "size": 41202477,
+  "notes": "예약 보내기: Muse가 열린 크롬 창으로 보내기"
 }

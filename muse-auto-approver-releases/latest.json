@@ -1,7 +1,7 @@
 {
-  "version": "2.5.14",
-  "name": "MuseApprover-Setup-2.5.14.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.14/MuseApprover-Setup-2.5.14.exe",
-  "size": 41219311,
-  "notes": "[[크롬프로필]] 추가, 켤 때 점검 경고 바로잡기"
+  "version": "2.5.17",
+  "name": "MuseApprover-Setup-2.5.17.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.17/MuseApprover-Setup-2.5.17.exe",
+  "size": 41245827,
+  "notes": "Muse 선택지 질문 알림·규칙, 10초 뒤 건너뛰기, 풋터"
 }

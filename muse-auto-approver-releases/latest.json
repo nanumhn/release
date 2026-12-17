@@ -1,7 +1,7 @@
 {
-  "version": "2.5.9",
-  "name": "MuseApprover-Setup-2.5.9.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.9/MuseApprover-Setup-2.5.9.exe",
-  "size": 41211922,
-  "notes": "Muse 전달 실패 표시를 잡아 예약 실패로 알림"
+  "version": "2.5.10",
+  "name": "MuseApprover-Setup-2.5.10.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.10/MuseApprover-Setup-2.5.10.exe",
+  "size": 41222280,
+  "notes": "보낸 뒤 1분·3분에 Muse 전달 실패를 다시 확인"
 }

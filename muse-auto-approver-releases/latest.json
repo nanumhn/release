@@ -1,7 +1,7 @@
 {
-  "version": "2.5.12",
-  "name": "MuseApprover-Setup-2.5.12.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.12/MuseApprover-Setup-2.5.12.exe",
-  "size": 41220993,
-  "notes": "예약 글에 [[현재시간]] 같은 바뀌는 글자"
+  "version": "2.5.14",
+  "name": "MuseApprover-Setup-2.5.14.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.14/MuseApprover-Setup-2.5.14.exe",
+  "size": 41219311,
+  "notes": "[[크롬프로필]] 추가, 켤 때 점검 경고 바로잡기"
 }

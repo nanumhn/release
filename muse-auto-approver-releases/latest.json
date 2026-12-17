@@ -1,7 +1,7 @@
 {
-  "version": "2.5.6",
-  "name": "MuseApprover-Setup-2.5.6.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.6/MuseApprover-Setup-2.5.6.exe",
-  "size": 41205630,
-  "notes": "예약 전송을 Muse 대화에 올라온 것으로 확인"
+  "version": "2.5.7",
+  "name": "MuseApprover-Setup-2.5.7.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.7/MuseApprover-Setup-2.5.7.exe",
+  "size": 41208584,
+  "notes": "예약 보내기 안정화"
 }

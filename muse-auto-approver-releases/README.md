@@ -3,7 +3,7 @@
 크롬 확장 프로그램 Muse가 보내는 승인 요청(허용/거부)을 정해 둔 규칙대로 대신 눌러 주는 Windows 프로그램입니다.
 
 ## 설치
-1. [최신 설치 파일](https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.6/MuseApprover-Setup-2.5.6.exe)을 받아 두 번 누릅니다.
+1. [최신 설치 파일](https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.7/MuseApprover-Setup-2.5.7.exe)을 받아 두 번 누릅니다.
 2. "Windows의 PC 보호" 창이 뜨면 [추가 정보] → [실행]을 누릅니다.
 3. 설치 화면에서 "바탕화면 아이콘", "윈도우 켤 때 시작"을 고를 수 있습니다.
 
@@ -13,6 +13,7 @@
 ## 버전 이력
 | 버전 | 날짜 | 바뀐 점 |
 |---|---|---|
+| 2.5.7 | 2026-12-18 | 예약 보내기 안정화 (전송 확인 정확히, 보내기 다시 누르기) |
 | 2.5.6 | 2026-12-17 | 예약을 보낸 뒤 Muse 대화에 올라왔는지 확인 |
 | 2.5.5 | 2026-12-17 | Muse가 없거나 옆 패널이 닫히면 알림, 예약 5분 전 미리 알림 |
 | 2.5.4 | 2026-12-17 | 예약 보내기를 Muse가 열린 크롬 창으로, 닫혀 있으면 알림 |

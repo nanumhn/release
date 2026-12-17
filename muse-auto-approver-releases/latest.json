@@ -1,7 +1,7 @@
 {
-  "version": "2.5.1",
-  "name": "MuseApprover-Setup-2.5.1.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.1/MuseApprover-Setup-2.5.1.exe",
-  "size": 41192241,
-  "notes": "누른 뒤 쓰던 창으로 포커스 되돌리기, 예약 만들기 한글 입력 수정"
+  "version": "2.5.2",
+  "name": "MuseApprover-Setup-2.5.2.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.2/MuseApprover-Setup-2.5.2.exe",
+  "size": 41195715,
+  "notes": "예약 보내기를 마우스 없이 백그라운드로"
 }

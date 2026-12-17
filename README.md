@@ -5,7 +5,7 @@
 
 | 프로그램 | 폴더 | 최신 버전 |
 |---|---|---|
-| Muse 자동 승인 도우미 | [muse-auto-approver-releases](muse-auto-approver-releases/) | 2.5.11 |
+| Muse 자동 승인 도우미 | [muse-auto-approver-releases](muse-auto-approver-releases/) | 2.5.12 |
 
 ## 폴더 규칙
 - `<프로그램>-releases/README.md`: 설치 방법과 버전 이력

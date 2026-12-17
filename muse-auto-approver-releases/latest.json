@@ -1,7 +1,7 @@
 {
-  "version": "2.5.11",
-  "name": "MuseApprover-Setup-2.5.11.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.11/MuseApprover-Setup-2.5.11.exe",
-  "size": 41219081,
-  "notes": "예약 1분 전부터 화면을 켜 두기"
+  "version": "2.5.12",
+  "name": "MuseApprover-Setup-2.5.12.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.12/MuseApprover-Setup-2.5.12.exe",
+  "size": 41220993,
+  "notes": "예약 글에 [[현재시간]] 같은 바뀌는 글자"
 }

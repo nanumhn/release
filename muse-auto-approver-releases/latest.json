@@ -1,7 +1,7 @@
 {
-  "version": "2.5.17",
-  "name": "MuseApprover-Setup-2.5.17.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.5.17/MuseApprover-Setup-2.5.17.exe",
-  "size": 41245827,
-  "notes": "Muse 선택지 질문 알림·규칙, 10초 뒤 건너뛰기, 풋터"
+  "version": "2.6.0",
+  "name": "MuseApprover-Setup-2.6.0.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.6.0/MuseApprover-Setup-2.6.0.exe",
+  "size": 45426933,
+  "notes": "새 디자인: 아이보리 바탕·잉크색 버튼·금빛 포인트, 글자·버튼 한 단계 작게"
 }

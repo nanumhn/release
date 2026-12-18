@@ -1,7 +1,7 @@
 {
-  "version": "2.6.1",
-  "name": "MuseApprover-Setup-2.6.1.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.6.1/MuseApprover-Setup-2.6.1.exe",
-  "size": 45796063,
-  "notes": "새 디자인(2.6.0)과 사용설명서 그림 업데이트"
+  "version": "2.6.2",
+  "name": "MuseApprover-Setup-2.6.2.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.6.2/MuseApprover-Setup-2.6.2.exe",
+  "size": 45789019,
+  "notes": "PC가 잠겨 있는 동안의 예약은 기다렸다가 잠금이 풀리면 보내요"
 }

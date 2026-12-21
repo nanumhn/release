@@ -1,7 +1,7 @@
 {
-  "version": "2.9.9",
-  "name": "MuseApprover-Setup-2.9.9.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v2.9.9/MuseApprover-Setup-2.9.9.exe",
-  "size": 46251049,
-  "notes": "Muse 카드·상태 카드 새 디자인, 바뀌는 글자 추가([[뮤즈명]] 등), 간격 예약 시작 분, 승인 창이 열려 있으면 예약 3분 미룸, 깨울 때 창이 앞으로 나오지 않게"
+  "version": "3.4.1",
+  "name": "MuseApprover-Setup-3.4.1.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v3.4.1/MuseApprover-Setup-3.4.1.exe",
+  "size": 46416626,
+  "notes": "구글 로그인(승인된 계정만 사용), 휴대폰으로 보내기·예약(Muse 리모컨 nanumn.com/muse/remote), 보내기 전용 크롬으로 창·포커스를 건드리지 않는 보내기, 네이버 로그인 매크로, Muse 질문·확인 요청 창"
 }

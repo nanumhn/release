@@ -7,7 +7,7 @@
 |---|---|---|
 | Muse 자동 승인 도우미 | [muse-auto-approver-releases](muse-auto-approver-releases/) | 2.9.9 |
 | 앤블 발행 에이전트 | [nblog-agent-releases](nblog-agent-releases/) | 0.1.52 |
-| 앤블 AI 워커 (관리자용) | [nblog-ai-worker-releases](nblog-ai-worker-releases/) | 0.1.73 |
+| 앤블 AI 워커 (관리자용) | [nblog-ai-worker-releases](nblog-ai-worker-releases/) | 0.1.75 |
 
 ## 폴더 규칙
 - `<프로그램>-releases/README.md`: 설치 방법과 버전 이력

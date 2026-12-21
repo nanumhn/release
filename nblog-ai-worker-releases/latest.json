@@ -1,8 +1,8 @@
 {
-  "version": "0.1.75",
-  "name": "nblog-ai-worker-setup-0.1.75.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/nblog-ai-worker-v0.1.75/nblog-ai-worker-setup-0.1.75.exe",
-  "size": 110903861,
-  "sha256": "92044b0b9440e51f0f0b925e6f0991b2beb57c465c47a6fe56338ec576342b04",
+  "version": "0.1.76",
+  "name": "nblog-ai-worker-setup-0.1.76.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/nblog-ai-worker-v0.1.76/nblog-ai-worker-setup-0.1.76.exe",
+  "size": 110905527,
+  "sha256": "7af998b67d1033e91b348b1106b3f89518f6d3e90eafc0ef5a0736370d0c9f01",
   "signed": false
 }

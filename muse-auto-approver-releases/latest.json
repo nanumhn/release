@@ -1,7 +1,8 @@
 {
-  "version": "3.4.1",
-  "name": "MuseApprover-Setup-3.4.1.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v3.4.1/MuseApprover-Setup-3.4.1.exe",
-  "size": 46416626,
-  "notes": "구글 로그인(승인된 계정만 사용), 휴대폰으로 보내기·예약(Muse 리모컨 nanumn.com/muse/remote), 보내기 전용 크롬으로 창·포커스를 건드리지 않는 보내기, 네이버 로그인 매크로, Muse 질문·확인 요청 창"
+  "version": "3.5.0",
+  "name": "MuseApprover-Setup-3.5.0.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v3.5.0/MuseApprover-Setup-3.5.0.exe",
+  "size": 46417067,
+  "sha256": "b29ea84714f83b1b34011420be281426fab88c8cd120b3adde4fdb9f258594ab",
+  "notes": "새 버전을 저절로 받아 두고, 이전 버전을 쓰고 있으면 알려 준 뒤 [업그레이드]/[나중에]를 고르게 함. 업그레이드하면 이전 버전을 끄고 지운 뒤 새 버전을 설치. 설치 파일을 직접 실행해도 똑같이 알리고 고름. 설치가 실패하면 이전 버전으로 되돌림"
 }

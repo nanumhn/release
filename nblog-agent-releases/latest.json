@@ -1,8 +1,8 @@
 {
-  "version": "0.1.54",
-  "name": "nblog-agent-setup-0.1.54.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/nblog-agent-v0.1.54/nblog-agent-setup-0.1.54.exe",
-  "size": 102924189,
-  "sha256": "5c302e3a4b1092c795542fd9b2da64781649d244f324216000787c11b72d5566",
+  "version": "0.1.55",
+  "name": "nblog-agent-setup-0.1.55.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/nblog-agent-v0.1.55/nblog-agent-setup-0.1.55.exe",
+  "size": 102924191,
+  "sha256": "38bea9eee22af9cc88234215fff757e5a5fcac8ff6d46f433b1ae6c4d741c5bd",
   "signed": false
 }

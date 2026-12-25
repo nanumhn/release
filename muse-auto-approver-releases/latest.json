@@ -1,8 +1,8 @@
 {
-  "version": "3.5.0",
-  "name": "MuseApprover-Setup-3.5.0.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v3.5.0/MuseApprover-Setup-3.5.0.exe",
-  "size": 46417067,
-  "sha256": "b29ea84714f83b1b34011420be281426fab88c8cd120b3adde4fdb9f258594ab",
-  "notes": "새 버전을 저절로 받아 두고, 이전 버전을 쓰고 있으면 알려 준 뒤 [업그레이드]/[나중에]를 고르게 함. 업그레이드하면 이전 버전을 끄고 지운 뒤 새 버전을 설치. 설치 파일을 직접 실행해도 똑같이 알리고 고름. 설치가 실패하면 이전 버전으로 되돌림"
+  "version": "3.6.6",
+  "name": "MuseApprover-Setup-3.6.6.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v3.6.6/MuseApprover-Setup-3.6.6.exe",
+  "size": 46453704,
+  "sha256": "0165d1f5888b7ac428e81399db2138196cadc75f4299235de42d187f5dc0d458",
+  "notes": "승인 확인 창에 Muse와 같은 단추(한 번만 허용 / 이 사이트 항상 허용 / 거부)와 요청 내용을 보여 줌. 초대·공유 규칙 카드도 물어봄. 켤 때 할 일을 설정에서 체크로 고름. 모든 Muse 카드에 보내기 전용 크롬 단추. 보내기 전용 크롬이 닫혀 있으면 예약 때 다시 열고 미뤄 보냄. 네이버 로그인 매크로가 브라우저 등록과 패스키 안내 화면을 처리"
 }

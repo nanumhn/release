@@ -5,7 +5,7 @@
 
 | 프로그램 | 폴더 | 최신 버전 |
 |---|---|---|
-| Muse 자동 승인 도우미 | [muse-auto-approver-releases](muse-auto-approver-releases/) | 3.6.6 |
+| Muse 자동 승인 도우미 | [muse-auto-approver-releases](muse-auto-approver-releases/) | 3.7.1 |
 | 앤블 발행 에이전트 | [nblog-agent-releases](nblog-agent-releases/) | 0.1.55 |
 | 앤블 AI 워커 (관리자용) | [nblog-ai-worker-releases](nblog-ai-worker-releases/) | 0.1.79 |
 

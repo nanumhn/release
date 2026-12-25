@@ -1,8 +1,8 @@
 {
-  "version": "3.6.6",
-  "name": "MuseApprover-Setup-3.6.6.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v3.6.6/MuseApprover-Setup-3.6.6.exe",
-  "size": 46453704,
-  "sha256": "0165d1f5888b7ac428e81399db2138196cadc75f4299235de42d187f5dc0d458",
-  "notes": "승인 확인 창에 Muse와 같은 단추(한 번만 허용 / 이 사이트 항상 허용 / 거부)와 요청 내용을 보여 줌. 초대·공유 규칙 카드도 물어봄. 켤 때 할 일을 설정에서 체크로 고름. 모든 Muse 카드에 보내기 전용 크롬 단추. 보내기 전용 크롬이 닫혀 있으면 예약 때 다시 열고 미뤄 보냄. 네이버 로그인 매크로가 브라우저 등록과 패스키 안내 화면을 처리"
+  "version": "3.7.1",
+  "name": "MuseApprover-Setup-3.7.1.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v3.7.1/MuseApprover-Setup-3.7.1.exe",
+  "size": 46451160,
+  "sha256": "91b280ac7b40db3a5e98130ab59d8081af0b0e0a7a2b46811431caff875bf5a3",
+  "notes": "메인 창을 작게 줄임. 상태를 카드 하나로 합치고, 최근 기록은 [기록] 단추로 봄. 현황판이 보내기 전용 크롬도 읽어 메인 창과 같은 Muse 상태를 보여 줌. 기록 창의 오늘 개수가 바로 바뀜"
 }

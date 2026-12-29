@@ -1,8 +1,8 @@
 {
-  "version": "3.7.1",
-  "name": "MuseApprover-Setup-3.7.1.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v3.7.1/MuseApprover-Setup-3.7.1.exe",
-  "size": 46451160,
-  "sha256": "91b280ac7b40db3a5e98130ab59d8081af0b0e0a7a2b46811431caff875bf5a3",
-  "notes": "메인 창을 작게 줄임. 상태를 카드 하나로 합치고, 최근 기록은 [기록] 단추로 봄. 현황판이 보내기 전용 크롬도 읽어 메인 창과 같은 Muse 상태를 보여 줌. 기록 창의 오늘 개수가 바로 바뀜"
+  "version": "3.11.0",
+  "name": "MuseApprover-Setup-3.11.0.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v3.11.0/MuseApprover-Setup-3.11.0.exe",
+  "size": 44416927,
+  "sha256": "135beac0c54ae8d0dc9099d3ed8f0fd07e204a27fb224439d46a27ad947b0040",
+  "notes": "승인 단추를 더 빨리 누름. [검토] 띠를 저절로 엶. 못 보낸 예약은 줄 서서 기다렸다 차례로 보냄. 연결된 Muse 창을 화면에 나눠 놓는 [창 배치]. Muse를 쓰는 크롬에 남아 있는 첨부창을 닫음(설정에서 끌 수 있음). '사이트에서 나가시겠습니까?' 창 자동 누르기(설정에서 켬). 네이버 로그인 매크로가 새 탭에서 로그인하고 로그인 방법을 고를 수 있음. 지금 확인 중인 Muse에 금빛 테두리"
 }

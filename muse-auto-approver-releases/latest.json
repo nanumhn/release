@@ -1,8 +1,8 @@
 {
-  "version": "3.11.0",
-  "name": "MuseApprover-Setup-3.11.0.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v3.11.0/MuseApprover-Setup-3.11.0.exe",
-  "size": 44416927,
-  "sha256": "135beac0c54ae8d0dc9099d3ed8f0fd07e204a27fb224439d46a27ad947b0040",
-  "notes": "승인 단추를 더 빨리 누름. [검토] 띠를 저절로 엶. 못 보낸 예약은 줄 서서 기다렸다 차례로 보냄. 연결된 Muse 창을 화면에 나눠 놓는 [창 배치]. Muse를 쓰는 크롬에 남아 있는 첨부창을 닫음(설정에서 끌 수 있음). '사이트에서 나가시겠습니까?' 창 자동 누르기(설정에서 켬). 네이버 로그인 매크로가 새 탭에서 로그인하고 로그인 방법을 고를 수 있음. 지금 확인 중인 Muse에 금빛 테두리"
+  "version": "3.12.2",
+  "name": "MuseApprover-Setup-3.12.2.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v3.12.2/MuseApprover-Setup-3.12.2.exe",
+  "size": 44422966,
+  "sha256": "ca771abeed6f983ff03b7e7f103735af9d1e71555059504da5366bdd87afe79a",
+  "notes": "글을 Muse 확장 옆 패널로 바로 보냄(창·마우스·키보드는 그대로). Muse가 쉬고 있으면 깨운 뒤 보냄. 연결이 끊겨 있으면 다시 연결될 때까지 잠시 기다렸다가 보내고, 안 되면 예전처럼 muse.ai 화면으로 보냄. 기록에 어느 쪽으로 보냈는지 적음"
 }

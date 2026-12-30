@@ -2,10 +2,10 @@
 
 앤블에서 예약한 블로그 글의 발행을 돕는 Windows용 프로그램입니다.
 
-- 현재 등록 버전: **0.1.55**
-- [설치 파일 다운로드](https://github.com/nanumhn/release/releases/download/nblog-agent-v0.1.55/nblog-agent-setup-0.1.55.exe)
-- [릴리스 및 파일 정보](https://github.com/nanumhn/release/releases/tag/nblog-agent-v0.1.55)
-- SHA-256: `38bea9eee22af9cc88234215fff757e5a5fcac8ff6d46f433b1ae6c4d741c5bd`
+- 현재 등록 버전: **0.1.56**
+- [설치 파일 다운로드](https://github.com/nanumhn/release/releases/download/nblog-agent-v0.1.56/nblog-agent-setup-0.1.56.exe)
+- [릴리스 및 파일 정보](https://github.com/nanumhn/release/releases/tag/nblog-agent-v0.1.56)
+- SHA-256: `522bac2a6ef204cb84e42e9d3175c493779b789d6a51303b6288e5416c9095fd`
 
 설치 파일은 운영 배포본과 동일합니다. 현재 코드 서명은 적용되어 있지 않습니다. 설치 및 연결은 [앤블](https://nblog.nanumn.com/)의 안내를 따르세요.
 

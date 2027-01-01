@@ -1,8 +1,8 @@
 {
-  "version": "3.12.2",
-  "name": "MuseApprover-Setup-3.12.2.exe",
-  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v3.12.2/MuseApprover-Setup-3.12.2.exe",
-  "size": 44422966,
-  "sha256": "ca771abeed6f983ff03b7e7f103735af9d1e71555059504da5366bdd87afe79a",
-  "notes": "글을 Muse 확장 옆 패널로 바로 보냄(창·마우스·키보드는 그대로). Muse가 쉬고 있으면 깨운 뒤 보냄. 연결이 끊겨 있으면 다시 연결될 때까지 잠시 기다렸다가 보내고, 안 되면 예전처럼 muse.ai 화면으로 보냄. 기록에 어느 쪽으로 보냈는지 적음"
+  "version": "3.13.0",
+  "name": "MuseApprover-Setup-3.13.0.exe",
+  "url": "https://github.com/nanumhn/release/releases/download/muse-auto-approver-v3.13.0/MuseApprover-Setup-3.13.0.exe",
+  "size": 44416945,
+  "sha256": "8083060cc7072bcbf0419eb2e0a1a633f71ea34813c84113b470014972da5557",
+  "notes": "승인 확인·사용한 날·PC 현황·휴대폰 명령을 나눔엔 서버(nanumn.com)와 주고받음. 하루 사용 한도 때문에 멈추지 않음. 서버가 잠깐 답하지 못해도 로그인이 풀리지 않음. 휴대폰으로 잡은 예약은 서버가 답할 때까지 10분 안에서 다시 확인하고 보냄. 다시 로그인하지 않아도 됨"
 }
